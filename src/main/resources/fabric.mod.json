@@ -3,10 +3,13 @@
   "id": "lesskelp",
   "version": "${version}",
   "name": "Less Kelp",
-  "description": "Ports Etomb's datapack to Fabric, reducing natural kelp generation for game balance and performance",
+  "description": "Ports Etomb's datapack to Fabric, reducing natural kelp generation for game balance and performance.",
   "authors": [
     "Rul"
   ],
+  "contact": {
+    "sources": "https://github.com/RulOfficial/less-kelp"
+  },
   "license": "MIT",
   "icon": "assets/lesskelp/icon.png",
   "environment": "*",

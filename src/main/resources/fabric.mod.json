@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lesskelp",
+  "version": "${version}",
+  "name": "Less Kelp",
+  "description": "Ports Etomb's datapack to Fabric, reducing natural kelp generation for game balance and performance",
+  "authors": [
+    "Rul"
+  ],
+  "license": "MIT",
+  "icon": "assets/lesskelp/icon.png",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

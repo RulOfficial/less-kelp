@@ -4,7 +4,7 @@ A Fabric port of Etomb's Less Kelp datapack that reduces natural kelp generation
 
 ## Requirements
 
-- Minecraft 1.21.4
+- Minecraft 1.21.1
 - Fabric Loader
 - Fabric API
 - Java 21 or later

@@ -15,6 +15,10 @@ Originally created by [Etomb](https://modrinth.com/datapack/less-kelp), the sour
 
 The cold and warm ocean placement files are ported from the original datapack.
 
+## License
+
+The port is distributed under the MIT License; see [LICENSE](LICENSE).
+
 ## Building
 
 On Linux or macOS:

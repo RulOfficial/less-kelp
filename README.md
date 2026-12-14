@@ -9,16 +9,6 @@ A Fabric port of Etomb's Less Kelp datapack that reduces natural kelp generation
 - Fabric API
 - Java 21 or later
 
-## Credits
-
-Originally created by [Etomb](https://modrinth.com/datapack/less-kelp), the source datapack is licensed under MIT.
-
-The cold and warm ocean placement files are ported from the original datapack.
-
-## License
-
-The port is distributed under the MIT License; see [LICENSE](LICENSE).
-
 ## Building
 
 On Linux or macOS:
@@ -34,3 +24,13 @@ gradlew.bat build
 ```
 
 Build output is written to `build/libs/`.
+
+## Credits
+
+Originally created by [Etomb](https://modrinth.com/datapack/less-kelp), the source datapack is licensed under MIT.
+
+The cold and warm ocean placement files are ported from the original datapack.
+
+## License
+
+The port is distributed under the MIT License; see [LICENSE](LICENSE).
